@@ -3,6 +3,7 @@ Binaries were built on Alpine Linux Edge. elinks-lite was built by gcc without j
 Here is script for js version:
 
 #!/bin/sh
+
 ./autogen.sh
 
 CFLAGS="-O2" LIBS="-lpthread" CC="g++" \
