@@ -47,7 +47,7 @@ CFLAGS="-O2" LIBS="-lpthread" CC="g++" \
 But first need to install required packages. For js version additional are: \
 libxml2-dev \
 sqlite-static \
-expat-static \
+expat-static
 
 libxml++5 there is no repository AFAIK. To build from sources:
 Install mm-common from testing repository.
