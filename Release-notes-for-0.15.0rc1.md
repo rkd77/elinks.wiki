@@ -1,6 +1,7 @@
 Binaries were built on Alpine Linux Edge. elinks-lite was built by gcc without js, elinks was built by g++ with QuickJS.
 
 Here is script for js version:
+
 #!/bin/sh
 ./autogen.sh
 
