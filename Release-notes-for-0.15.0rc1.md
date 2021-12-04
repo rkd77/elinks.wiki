@@ -75,7 +75,8 @@ make install
 On arm architectures make may fail, so download this file: https://raw.githubusercontent.com/ftk/quickjspp/master/quickjs/CMakeLists.txt
 Install cmake from repository.
 
-```mkdir build
+```
+mkdir build
 cd build
 cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr ..
 make
