@@ -2,6 +2,7 @@ Binaries were built on Alpine Linux Edge. elinks-lite was built by gcc without j
 
 Here is script for js version:
 
+```
 #!/bin/sh
 
 ./autogen.sh
@@ -41,17 +42,19 @@ CFLAGS="-O2" LIBS="-lpthread" CC="g++" \
 --with-quickjs \
 --enable-gemini \
 --enable-nntp
+```
 
-But first need to install required packages. For js version additional are:
-libxml2-dev
-sqlite-static
-expat-static
+But first need to install required packages. For js version additional are: \
+libxml2-dev \
+sqlite-static \
+expat-static \
 
 libxml++5 there is no repository AFAIK. To build from sources:
 Install mm-common from testing repository.
 Install libtool and git.
 
 Then
+```
 git clone https://github.com/libxmlplusplus/libxmlplusplus
 cd libxmlplusplus
 ./autogen.sh
@@ -60,19 +63,23 @@ cd libxmlplusplus
 --disable-documentation
 make
 make install
+```
 
 quickjs is not in repository, so
 Download quickjs-2021-03-27.tar.xz, unpack.
+```
 cd quickjs-2021-03-27
 make prefix=/usr
 make install
+```
 On arm architectures make may fail, so download this file: https://raw.githubusercontent.com/ftk/quickjspp/master/quickjs/CMakeLists.txt
 Install cmake from repository.
 
-mkdir build
+```mkdir build
 cd build
 cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr ..
 make
 make install
+```
 
 And finally you can build elinks.
