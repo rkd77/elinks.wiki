@@ -1,0 +1,1 @@
+Only po/POTFILES was updated. No binaries.
