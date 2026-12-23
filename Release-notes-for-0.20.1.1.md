@@ -1,1 +1,1 @@
-No binaries.
+Only win64 binaries. mingw32 is turning off in msys2. I don't want to rebuild dependencies myself.
